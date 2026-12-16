@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Keep civic report reads and writes behind `src/lib/civicfix-storage.ts`; the first-build demo is browser-only and should not imitate a live service.
